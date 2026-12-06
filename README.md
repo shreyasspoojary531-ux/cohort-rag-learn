@@ -1,1 +1,1 @@
-this is a rag project
+this is a rag project, using semetic search and its my first rag project.

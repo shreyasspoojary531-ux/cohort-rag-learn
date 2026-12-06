@@ -3,3 +3,4 @@ used pinecone as database
 we used groq api
 used cohere embedding models
 and manually coded with perfect understanding over the logics and concepts
+thank youu
